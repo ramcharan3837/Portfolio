@@ -25,7 +25,7 @@ proficiency in MERN stack Web Development' ghlink='https://github.com/pranav0208
                 <ProjectCard imgPath={Portfolio} heading='Personal Portfolio' description='Created an interactive portfolio utilizing a combination of
 React, CSS and Bootstrap frameworks. Designed and
 implemented various projects, showcasing my skill and
-interest in Web Development' ghlink='https://github.com/ramcharan3837/Portfolio' viewlink='https://latest-portfolio-dvh5.onrender.com' />
+interest in Web Development' ghlink='https://github.com/ramcharan3837/Portfolio' viewlink='https://portfolio-x5hs.onrender.com' />
             </div>
             <div>
                 <Contact />
